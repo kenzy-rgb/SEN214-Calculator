@@ -1,5 +1,7 @@
 # Welcome to your Expo app 👋
 
+- **Latest Build:** [Expo Build](https://expo.dev/accounts/kennyxx/projects/SEN214Calculator/builds/b83c1a53-572e-456c-a3bd-7c47aa57e4e6)
+
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 ## Get started
